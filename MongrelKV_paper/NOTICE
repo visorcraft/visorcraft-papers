@@ -1,0 +1,81 @@
+Mindfall™ & MongrelKV™ Paper Reproduction Artifacts — Attribution & License Notice
+==================================================================================
+
+Copyright (c) 2026 VisorCraft
+
+1. License Matrix
+-----------------
+- **Bolt E4B & Cascade 3 LoRA Adapters (`paper-artifacts-v1`):**
+  Licensed under the **OpenMDW License Agreement, version 1.1 (OpenMDW-1.1)**
+  (`LICENSE-OPENMDW-1.1.txt`), matching their NVIDIA OpenMDW-1.1 base models.
+- **Qwen4-35B-A3B LoRA Adapter (`qwen4_c2_ckpt35.tar.gz`):**
+  Licensed under the **Apache License, Version 2.0** (`LICENSE-APACHE`),
+  matching its `Qwen/Qwen4-35B-A3B` Apache-2.0 base model.
+- **Mindfall P2 Dense Retriever (`mindfall_p2_retriever.tar.gz`):**
+  Licensed under the **Apache License, Version 2.0** (`LICENSE-APACHE`),
+  derived from `BAAI/bge-base-en-v1.5` (MIT License).
+- **Reproduction Scripts & Code (`*.sh`, `*.py`):**
+  Dual-licensed under **MIT OR Apache-2.0** (`LICENSE-MIT`, `LICENSE-APACHE` at
+  the repository root).
+- **Benchmark Results & Per-Question Traces (`RESULTS*.md`, `results*.json`,
+  `per_question/`):**
+  Licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)**
+  (`LICENSE-CC-BY-4.0` at the repository root; attribution/citation required).
+- **Trademarks:**
+  Mindfall™, MongrelKV™, and MongrelDB™ are trademarks of VisorCraft; see
+  `TRADEMARKS.md` at the repository root.
+
+2. Upstream Base Model Attribution
+----------------------------------
+- **Bolt E4B LoRA adapters (`bolt_v8_180`, `bolt_v8base_180`, `bolt_v2_10`,
+  `bolt_v2_20`, `bolt_v2_30`, `bolt_v8anchor_30`, `bolt_clean_rag`,
+  `bolt_student_80`, `bolt_student_40`, `bolt_w19f`, `bolt_b6_vm6_ckpt30`):**
+  Derived from `nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16`.
+  Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+  Base model weights and NVIDIA-provided model materials are licensed under
+  the OpenMDW License Agreement, version 1.1 (OpenMDW-1.1); see
+  `LICENSE-OPENMDW-1.1.txt`.
+  `nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16` is post-trained from Google
+  Gemma 4 E4B (licensed under the Apache License, Version 2.0).
+
+- **Cascade 3-30B-A3B LoRA adapter (`cascade3_v9_final`):**
+  Derived from `nvidia/Nemotron-Labs-Cascade-3-30B-A3B`.
+  Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+  Base model materials are licensed under OpenMDW-1.1; see
+  `LICENSE-OPENMDW-1.1.txt`.
+
+- **Qwen4-35B-A3B LoRA adapter (`qwen4_c2_ckpt35`):**
+  Derived from `Qwen/Qwen4-35B-A3B` by Alibaba Cloud / Qwen Team, licensed
+  under the Apache License, Version 2.0; see `LICENSE-APACHE`.
+
+- **Mindfall P2 Dense Retriever (`mindfall_p2_retriever`):**
+  Derived from `BAAI/bge-base-en-v1.5` by the Beijing Academy of Artificial
+  Intelligence (BAAI), licensed under the MIT License:
+
+      MIT License
+
+      Copyright (c) 2023 Beijing Academy of Artificial Intelligence (BAAI)
+
+      Permission is hereby granted, free of charge, to any person obtaining a copy
+      of this software and associated documentation files (the "Software"), to deal
+      in the Software without restriction, including without limitation the rights
+      to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+      copies of the Software, and to permit persons to whom the Software is
+      furnished to do so, subject to the following conditions:
+
+      The above copyright notice and this permission notice shall be included in all
+      copies or substantial portions of the Software.
+
+      THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+      IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+      FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+      AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+      LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+      OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+      SOFTWARE.
+
+3. Distribution Terms
+---------------------
+Any redistribution of Bolt E4B or Cascade 3 adapter archives must retain
+`NOTICE` and `LICENSE-OPENMDW-1.1.txt`. Any redistribution of Qwen4 adapter
+or `mindfall_p2_retriever` archives must retain `NOTICE` and `LICENSE-APACHE`.

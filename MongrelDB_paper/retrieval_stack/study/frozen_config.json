@@ -1,0 +1,75 @@
+{
+  "same_pipeline_rrf": 1,
+  "stack": {
+    "limit": 10,
+    "retrievers": {
+      "dense": {
+        "model": "all-MiniLM-L6-v2",
+        "dimension": 384,
+        "metric": "cosine",
+        "index": "Hnsw",
+        "quantization": "Dense",
+        "m": 16,
+        "ef_construction": 100,
+        "ef_search": 100,
+        "k": 100,
+        "weight": 0.5
+      },
+      "bm25": {
+        "analyzer": {"lowercase": true, "stopwords": true, "stemming": true},
+        "k1": 1.2,
+        "b": 0.75,
+        "query": "full_text",
+        "k": 100,
+        "weight": 0.25
+      },
+      "sparse": {
+        "model": "granite_sparse",
+        "id": "ibm-granite/granite-embedding-30m-sparse",
+        "revision": "ad82b1fd09541c998c8d45045d601c51fdb8a9b7",
+        "max_sequence_length": 512,
+        "max_terms_doc": 128,
+        "max_terms_query": 32,
+        "pruning": "weight descending, token id ascending, store by token id",
+        "metric": "dot_product",
+        "k": 100,
+        "weight": 0.25
+      }
+    },
+    "fusion": {
+      "method": "weighted_z_score",
+      "population": "authorized_union",
+      "score_missing": true,
+      "zero_overlap": 0,
+      "dense_score": "1 - cosine_distance",
+      "ddof": 0,
+      "zero_contribution_if_sd_at_most": 1e-12,
+      "tie_break": "row_id_ascending"
+    },
+    "feedback": null,
+    "phrase_boost": null
+  },
+  "stack_rerank": {
+    "base": "stack",
+    "rerank": {
+      "model": "ce_bge_base",
+      "id": "BAAI/bge-reranker-base",
+      "revision": "2cfc18c9415c912f9d8155881c133215df768a70",
+      "max_sequence_length": 512,
+      "candidate_limit": 20,
+      "normalization": "min_max_separately_over_prefix",
+      "range_floor": 1e-12,
+      "fused_weight": 0.75,
+      "raw_logit_weight": 0.25,
+      "tie_break": "fused_rank_ascending"
+    }
+  },
+  "lexical_only": {
+    "base": "stack.retrievers.bm25",
+    "k": 50,
+    "limit": 10,
+    "score": "bm25 / best_bm25 + 0.30 * adjacent_pair_coverage",
+    "adjacent_pair_coverage": "fraction of distinct ordered adjacent analyzed query term pairs also adjacent in analyzed document, zero if none",
+    "tie_break": "row_id_ascending"
+  }
+}

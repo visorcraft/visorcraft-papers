@@ -1,0 +1,122 @@
+{
+ "v8_180": {
+  "neither_refused": {
+   "n": 418,
+   "delta": -0.07655502392344497,
+   "lo": -0.11722488038277512,
+   "hi": -0.03588516746411483
+  },
+  "equal_abstention": {
+   "n": 470,
+   "refusals_a": 22,
+   "refusals_b": 41,
+   "extra_refusals": 19,
+   "lower": -0.11063829787234042,
+   "upper": -0.07021276595744681
+  },
+  "credit_on_refusals": {
+   "a": 1.0,
+   "b": 4.0
+  }
+ },
+ "v8base_180": {
+  "neither_refused": {
+   "n": 411,
+   "delta": -0.046228710462287104,
+   "lo": -0.0948905109489051,
+   "hi": 0.0
+  },
+  "equal_abstention": {
+   "n": 470,
+   "refusals_a": 10,
+   "refusals_b": 56,
+   "extra_refusals": 46,
+   "lower": -0.12340425531914893,
+   "upper": -0.02553191489361702
+  },
+  "credit_on_refusals": {
+   "a": 0.0,
+   "b": 3.0
+  }
+ },
+ "v2_10": {
+  "neither_refused": {
+   "n": 414,
+   "delta": -0.04106280193236715,
+   "lo": -0.08454106280193237,
+   "hi": 0.004830917874396135
+  },
+  "equal_abstention": {
+   "n": 470,
+   "refusals_a": 13,
+   "refusals_b": 51,
+   "extra_refusals": 38,
+   "lower": -0.10851063829787234,
+   "upper": -0.027659574468085105
+  },
+  "credit_on_refusals": {
+   "a": 0.0,
+   "b": 3.0
+  }
+ },
+ "v2_20": {
+  "neither_refused": {
+   "n": 428,
+   "delta": -0.04439252336448598,
+   "lo": -0.08644859813084112,
+   "hi": -0.002336448598130841
+  },
+  "equal_abstention": {
+   "n": 470,
+   "refusals_a": 12,
+   "refusals_b": 40,
+   "extra_refusals": 28,
+   "lower": -0.09361702127659574,
+   "upper": -0.03404255319148936
+  },
+  "credit_on_refusals": {
+   "a": 1.0,
+   "b": 2.0
+  }
+ },
+ "v2_30": {
+  "neither_refused": {
+   "n": 425,
+   "delta": -0.04,
+   "lo": -0.08235294117647059,
+   "hi": 0.002352941176470588
+  },
+  "equal_abstention": {
+   "n": 470,
+   "refusals_a": 14,
+   "refusals_b": 41,
+   "extra_refusals": 27,
+   "lower": -0.08297872340425531,
+   "upper": -0.02553191489361702
+  },
+  "credit_on_refusals": {
+   "a": 1.0,
+   "b": 2.0
+  }
+ },
+ "v8anchor_30": {
+  "neither_refused": {
+   "n": 439,
+   "delta": -0.02733485193621868,
+   "lo": -0.0683371298405467,
+   "hi": 0.01366742596810934
+  },
+  "equal_abstention": {
+   "n": 470,
+   "refusals_a": 3,
+   "refusals_b": 30,
+   "extra_refusals": 27,
+   "lower": -0.08085106382978724,
+   "upper": -0.023404255319148935
+  },
+  "credit_on_refusals": {
+   "a": 0.0,
+   "b": 1.0
+  }
+ }
+}

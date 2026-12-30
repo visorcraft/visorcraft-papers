@@ -1,0 +1,4 @@
+# Whitespace-separated, one line per saved arm: <ckpt> <T|G|Q> <dir with longmemeval_s_traces.jsonl and longmemeval_s_report.json>  <dir with longmemeval_judge_traces.jsonl and longmemeval_judge_report.json>
+# Copy to reuse_map.tsv and add only the arms the automatic search misses. $SAVED_ROOT and $ROOT are expanded.
+# The Q path below is a placeholder, not a recorded location.
+#v8_180	Q	$SAVED_ROOT/stage1_r32_text_teacher_v44bal7_v8/REPLACE_ME/lme	$SAVED_ROOT/stage1_r32_text_teacher_v44bal7_v8/REPLACE_ME/judge

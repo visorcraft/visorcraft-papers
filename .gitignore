@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Rust build outputs
+target/
+cargo_target/
+cargo_target_*/
+
+# Local operator config & runtime outputs
+MongrelKV_paper/env.sh
+MongrelKV_paper/adapters/
+MongrelKV_paper/paper_runs*/
+MongrelDB_paper/downloaded_results/
+MongrelDB_paper/containers/
+MongrelDB_paper/dbstate/
+MongrelDB_paper/logs/
+MongrelDB_paper/models/
+MongrelDB_paper/scratch/
+MongrelDB_paper/src/
+MongrelDB_paper/retrieval_stack/models/hf/
+MongrelDB_paper/retrieval_stack/models/manifest.json
+MongrelDB_paper/retrieval_stack/models/doccache_*.pkl
+MongrelDB_paper/retrieval_stack/study/cache/
+*.log
+.DS_Store

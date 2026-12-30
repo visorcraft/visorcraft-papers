@@ -1,0 +1,14 @@
+{
+ "source": "hotpotqa/hotpot_qa distractor validation-00000-of-00001.parquet",
+ "source_sha256": "c20b638ca82b21d04fe12e14ff417ad05153d4d215a65de54497fca4e972f7c6",
+ "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+ "embedding_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+ "dim": 384,
+ "normalized": true,
+ "n_docs": 34000,
+ "versions_per_doc": 4,
+ "n_queries": 2000,
+ "query_offset": 136000,
+ "n_candidates": 35002,
+ "vectors_sha256": "e2ca7b91c3b39ca595c3f737b418780776cb9a5c6e7a113b013814c601bc65a4"
+}

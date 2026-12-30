@@ -1,0 +1,11 @@
+# Verified Python evaluation environment for Mindfall / MongrelKV paper reproduction
+# Tested on NVIDIA RTX PRO 6000 Blackwell Server Edition (96 GB, CUDA 12.8/13.0, BF16)
+# Pinned train/eval_longmemeval_s.py SHA-256 (anonymize_session_ids=True, s01..sN): 82f171b40a2f7c4dbeb888df93fac0a77c2929cc1677d024db83ac6773307e79
+
+torch==2.11.0
+transformers==5.27.1
+peft==0.22.0
+accelerate>=1.16.0
+safetensors>=0.5.0
+numpy>=2.0.0
+sentence-transformers>=3.0.0

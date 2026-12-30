@@ -1,0 +1,151 @@
+{
+  "repository": "visorcraft/visorcraft-papers",
+  "release_tag": "paper-artifacts-v1",
+  "release_url": "https://github.com/visorcraft/visorcraft-papers/releases/tag/paper-artifacts-v1",
+  "adapters": [
+    {
+      "name": "bolt_v8_180",
+      "license": "OpenMDW-1.1",
+      "archive": "bolt_v8_180.tar.gz",
+      "archive_sha256": "6e88ef3eec6389b874fb8220c29051abc6cf04830ea503863925cce9d7ce5ef6",
+      "archive_bytes": 257945374,
+      "base_model": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
+      "adapter_model_safetensors_sha256": "30300c07222f3e6866ff177b7b2dd839f0b7f9a7603295cc9a40373f2c8b605f",
+      "adapter_model_safetensors_bytes": 279129344
+    },
+    {
+      "name": "bolt_v8base_180",
+      "license": "OpenMDW-1.1",
+      "archive": "bolt_v8base_180.tar.gz",
+      "archive_sha256": "5b2ea8cef0ccbf469ec8f7cb9ca919534a56cb64a6209e32bfc85fe0e5489638",
+      "archive_bytes": 257954105,
+      "base_model": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
+      "adapter_model_safetensors_sha256": "bb458b19da6b22113b5430c80bc860d9f75f8646c19b2aee45c9d485655fe164",
+      "adapter_model_safetensors_bytes": 279129344
+    },
+    {
+      "name": "bolt_v2_10",
+      "license": "OpenMDW-1.1",
+      "archive": "bolt_v2_10.tar.gz",
+      "archive_sha256": "b77933dbd863102bb9223aff9cfdd50dc03630c5910b5deac81a16c0079d578c",
+      "archive_bytes": 257952704,
+      "base_model": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
+      "adapter_model_safetensors_sha256": "f7b2d938e73f1bf243c87bbd78e03afc7bdf4fcbd74c17339663f442692c3781",
+      "adapter_model_safetensors_bytes": 279129344
+    },
+    {
+      "name": "bolt_v2_20",
+      "license": "OpenMDW-1.1",
+      "archive": "bolt_v2_20.tar.gz",
+      "archive_sha256": "5c956cdecc9ab173d2494e106c2cb658c79a954b2bff7f06c82988cc4264552e",
+      "archive_bytes": 257954728,
+      "base_model": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
+      "adapter_model_safetensors_sha256": "fe6ff6af1842af941825b3d4db6f9c00be89344e1add70f081f7f02a4d63c7a1",
+      "adapter_model_safetensors_bytes": 279129344
+    },
+    {
+      "name": "bolt_v2_30",
+      "license": "OpenMDW-1.1",
+      "archive": "bolt_v2_30.tar.gz",
+      "archive_sha256": "cf5fc9de4b6ee7324d91c110b55d80125abea66a20014eca8170f3baed7614cd",
+      "archive_bytes": 257954722,
+      "base_model": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
+      "adapter_model_safetensors_sha256": "0d6fdcdac35b1b085d624611c75b0672c7dcaa311d49082947eb272cba3c5056",
+      "adapter_model_safetensors_bytes": 279129344
+    },
+    {
+      "name": "bolt_v8anchor_30",
+      "license": "OpenMDW-1.1",
+      "archive": "bolt_v8anchor_30.tar.gz",
+      "archive_sha256": "c48619cab4e9d0cd9c018654899302b43d656cf4e0ee7997f6618103d0eb1494",
+      "archive_bytes": 257959429,
+      "base_model": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
+      "adapter_model_safetensors_sha256": "1c8edaced92e1f60dbcd1de80d28d4b0ce3a159ebc7001a0d875d45e260b574e",
+      "adapter_model_safetensors_bytes": 279129344
+    },
+    {
+      "name": "bolt_clean_rag",
+      "license": "OpenMDW-1.1",
+      "archive": "bolt_clean_rag.tar.gz",
+      "archive_sha256": "2e4e6ec0f49b6c883852b061a950a9095ef9bfd1a59603ab82fa8126a80c62f6",
+      "archive_bytes": 128935762,
+      "base_model": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
+      "adapter_model_safetensors_sha256": "5263bf3d210adbe7a0104f957d31a4c3a3e6a9f5210816b0174c720140d5fa59",
+      "adapter_model_safetensors_bytes": 139602808
+    },
+    {
+      "name": "bolt_student_80",
+      "license": "OpenMDW-1.1",
+      "archive": "bolt_student_80.tar.gz",
+      "archive_sha256": "4317d3f1ee4b5cbf00d58f511fd38424fbc696523409c84b77fca3a0f2873cab",
+      "archive_bytes": 257944224,
+      "base_model": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
+      "adapter_model_safetensors_sha256": "5ec732131726b1d0303c4d980e586470183938a403d9d7a32131485e5e53a0db",
+      "adapter_model_safetensors_bytes": 279129344
+    },
+    {
+      "name": "bolt_student_40",
+      "license": "OpenMDW-1.1",
+      "archive": "bolt_student_40.tar.gz",
+      "archive_sha256": "93c547c618c1a05121f192ce6329b37c124f6f0db3203f70140f8ec81b626384",
+      "archive_bytes": 257941136,
+      "base_model": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
+      "adapter_model_safetensors_sha256": "24caa7baa1e4ce8aa7f2d1302da6073b8d0abd132d0fb443af6b2cfd22b2ebb2",
+      "adapter_model_safetensors_bytes": 279129344
+    },
+    {
+      "name": "bolt_w19f",
+      "license": "OpenMDW-1.1",
+      "archive": "bolt_w19f.tar.gz",
+      "archive_sha256": "3fd1af1ee2a05737120b4ec5299204048fed8993f1ebacf5e6dec0153763855c",
+      "archive_bytes": 258255215,
+      "base_model": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
+      "adapter_model_safetensors_sha256": "26d2df7a7a97e4fe0959be0ef5296bea2da0eb9b66ea67a9c563ffa1cc381b54",
+      "adapter_model_safetensors_bytes": 279129344
+    },
+    {
+      "name": "bolt_b6_vm6_ckpt30",
+      "license": "OpenMDW-1.1",
+      "archive": "bolt_b6_vm6_ckpt30.tar.gz",
+      "archive_sha256": "1caaa8035f2ad35312c63420a64d58b91f5f466d263c9e80e15f2b1dc95f3881",
+      "archive_bytes": 128939578,
+      "base_model": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
+      "adapter_model_safetensors_sha256": "67b87f4e747f980d6e58e34ce66c89ddb2e991f750e28733c3b64025f324e6af",
+      "adapter_model_safetensors_bytes": 139602808
+    },
+    {
+      "name": "cascade3_v9_final",
+      "license": "OpenMDW-1.1",
+      "archive": "cascade3_v9_final.tar.gz",
+      "archive_sha256": "fcefdc7b63e42da70a2a350008fd58e973667544936def9beb36efbf107c3225",
+      "archive_bytes": 45273425,
+      "base_model": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "adapter_model_safetensors_sha256": "372d1a540732c9110c50796402a0054f13b0792fa7485e5bd6606fccd0f1ac6d",
+      "adapter_model_safetensors_bytes": 49020984
+    },
+    {
+      "name": "qwen4_c2_ckpt35",
+      "license": "Apache-2.0",
+      "archive": "qwen4_c2_ckpt35.tar.gz",
+      "archive_sha256": "784531d79d854ad41f38d8c4a470d10a396a648c2fb8bde3c9f60f7b05cd53c3",
+      "archive_bytes": 50809021,
+      "base_model": "Qwen/Qwen4-35B-A3B",
+      "adapter_model_safetensors_sha256": "c4c5934816cd24ebbb2b3e93d7f51c36e84c962d81834f758632aea37a8c1ef0",
+      "adapter_model_safetensors_bytes": 55061008
+    },
+    {
+      "name": "mindfall_p2_retriever",
+      "kind": "retriever",
+      "license": "Apache-2.0",
+      "upstream_base_license": "MIT",
+      "archive": "mindfall_p2_retriever.tar.gz",
+      "archive_sha256": "2f8d88a261004ef6fd08750862f6c3695c993fe1349ffd8d2a4ef35c5dd65d42",
+      "archive_bytes": 170258329,
+      "base_model": "BAAI/bge-base-en-v1.5",
+      "model_safetensors_sha256": "041b59016ae773f5c6d30d632a0ea182d5ba5b3d410c24eb27a3439ed416771a",
+      "model_safetensors_bytes": 218988688,
+      "tokenizer_json_sha256": "50a836aee2232c214d217a5c8d496ce92235978f70f113a1408087f932002c13",
+      "mindfall_retriever_config_json_sha256": "fa5be6af65596f91a209a3e1d1f1e3889367fc9a2f9a7f0e8c915496b42edb5a"
+    }
+  ]
+}

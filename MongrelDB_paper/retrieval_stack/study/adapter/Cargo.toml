@@ -1,0 +1,8 @@
+[package]
+name = "study_adapter"
+version = "0.1.0"
+edition = "2021"
+[dependencies]
+mongreldb-core = { path = "../../src/crates/mongreldb-core" }
+serde_json = "1"
+[workspace]

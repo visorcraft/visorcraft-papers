@@ -1,0 +1,14 @@
+[
+ {
+  "source": "BEIR scifact",
+  "zip_sha256": "536e14446a0ba56ed1398ab1055f39fe852686ecad24a6306c80c490fa8e0165",
+  "docs": 5183,
+  "queries": 300
+ },
+ {
+  "source": "BEIR fiqa",
+  "zip_sha256": "32c7df99ed21252fdfb2cf3f5673502a8d245ee0c44c4a133570d92ce2b3ad02",
+  "docs": 20000,
+  "queries": 648
+ }
+]
